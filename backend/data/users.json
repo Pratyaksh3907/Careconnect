@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1762783420926,
+    "name": "Pratyaksh",
+    "email": "praty@example.com",
+    "password": "$2b$10$DHG.alhdL0bZiWJqd/cqaOyQJ3p1KoZ00WcDYUlDHSwFmDucfxJxm"
+  },
+  {
+    "id": 1762785439018,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "$2b$10$ln5QoaYD2fm82pHo/aNVjO01TXg3O8ay.nSTCfgN.HWBBLgHeoPUm"
+  },
+  {
+    "id": 1762832446013,
+    "name": "abhav",
+    "email": "abhav@gmail.com",
+    "password": "$2b$10$T0ZbhjV3RNDBHQFS8HG0Q.fO8Ff5h.J54wPfX5qB7Ca/J54WwoaHO"
+  }
+]
